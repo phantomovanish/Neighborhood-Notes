@@ -30,6 +30,10 @@ You do not have to be on a list. If you want a page, take one.
 
 A page can be a few lines, a story, a correction, a link to your own work, or just what you want a stranger to understand. Use your own name or a handle. You decide what is public.
 
+## Longer notes
+
+- [Read the longer notes](notes/README.md)
+
 ## Character references
 
 If you know someone here, you can add a character reference in your own name.
