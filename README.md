@@ -4,6 +4,10 @@ A public notebook for **Steve-O**, **Bill Reed**, and everyone in the neighborho
 
 This is not a club, a campaign, or a loyalty test. It is an invitation to think in public, in your own words.
 
+## Why this exists
+
+Talent is spread around. Opportunity is not. This is a small place to practice thinking in public, without anyone telling you what to conclude.
+
 ## Steve-O's corner
 
 Steve-O, this is your page to use. You do not need anyone to write for you.

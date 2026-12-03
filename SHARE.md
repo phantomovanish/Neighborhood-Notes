@@ -4,7 +4,7 @@
 
 Copy and paste:
 
-> Neighborhood Notes is open. It is a public notebook, not a club or a campaign. If you want a page, write in your own words. If you know someone, add a character reference in your own name. No one speaks for you.
+> Neighborhood Notes is open. It is a public notebook, not a club or a campaign. Talent is spread around; opportunity is not. If you want a page, write in your own words. If you know someone, add a character reference in your own name. No one speaks for you.
 >
 > https://github.com/phantomovanish/Neighborhood-Notes
 
