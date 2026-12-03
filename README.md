@@ -1,6 +1,8 @@
 # Neighborhood Notes
 
-A public notebook for **Steve-O** and the neighbors who know him. This is a place for first-person notes, stories, and character references—written by the people themselves, not by a spokesperson.
+A public notebook for **Steve-O**, **Bill Reed**, and everyone in the neighborhood—including the people we have not mentioned yet. This is a place for first-person notes, stories, and character references, written by the people themselves, not by a spokesperson.
+
+This is not a club, a campaign, or a loyalty test. It is an invitation to think in public, in your own words.
 
 ## Steve-O's corner
 
@@ -11,14 +13,31 @@ Steve-O, this is your page to use. You do not need anyone to write for you.
 
 A note can be a memory, an observation, a correction, a story, or just what you think about the neighborhood. Use your own words. Short is fine.
 
-## For neighbors
+## Bill Reed
 
-If you know Steve-O, you can add a character reference in your own name.
+Bill Reed's public tribute lives in the Uniquea archive: [LJHR: William Henry Reed II, “Bill Reed”](https://github.com/phantomovanish/Uniquea/tree/main/docs/tributes/ljhr-bill-reed). It is a tribute, not a page he wrote here. No one speaks for him in this notebook.
+
+## Everyone else
+
+You do not have to be on a list. If you want a page, take one.
+
+- [Start your own page](https://github.com/phantomovanish/Neighborhood-Notes/issues/new?template=your-page.md)
+- [Read the pages](https://github.com/phantomovanish/Neighborhood-Notes/issues?q=is%3Aissue)
+
+A page can be a few lines, a story, a correction, a link to your own work, or just what you want a stranger to understand. Use your own name or a handle. You decide what is public.
+
+## Character references
+
+If you know someone here, you can add a character reference in your own name.
 
 - [Add a character reference](https://github.com/phantomovanish/Neighborhood-Notes/issues/new?template=character-reference.md)
 - [Read the references](https://github.com/phantomovanish/Neighborhood-Notes/issues?q=is%3Aissue+label%3Areference)
 
-Say what you have seen, how long you have known him, and what you would want a stranger to understand. Speak only for yourself.
+Say what you have seen, how long you have known the person, and what you would want a stranger to understand. Speak only for yourself.
+
+## Share this notebook
+
+- [Copy a short invitation](SHARE.md)
 
 ## House rules
 
@@ -28,4 +47,4 @@ Say what you have seen, how long you have known him, and what you would want a s
 4. **Correct your own record.** If you get something wrong, say so and fix it.
 5. **No spam, doxxing, or impersonation.**
 
-This is a neighborly notebook, not an official biography. Nothing here is a medical, legal, or service record.
+This is a neighborly notebook, not an official biography. Nothing here is a medical, legal, or service record. No one is added without their own words.
