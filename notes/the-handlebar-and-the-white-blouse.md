@@ -64,6 +64,8 @@ That is the part worth keeping: the memory that seemed to come from nowhere had 
 
 The passage ends with a name and stops. The rest is Open. The name is private. If you want to finish the sentence, the notebook will take it exactly.
 
+The next part continues in [The Rescue and the Hump](the-rescue-and-the-hump.md).
+
 ## For the record
 
 - **1111 Sumter Street is in Dothan, Alabama**, not Selma. The house was built in 1962. The neighbor’s exact house number and name stay private.

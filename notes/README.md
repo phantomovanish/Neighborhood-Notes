@@ -13,3 +13,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Orb and the False God](the-orb-and-the-false-god.md) — proportion, local clocks, and the Stargate riff.
 - [Fermi Drive and the Heliopause](fermi-drive-and-the-heliopause.md) — the Otay Mesa street, the Fermi paradox, the DNA-scrub idea, and the virgin-birth comparison.
 - [The Handlebar and the White Blouse](the-handlebar-and-the-white-blouse.md) — the 1965 fall at 1111 Sumter Street, the first TBI, and the rescue behind the memory.
+- [The Rescue and the Hump](the-rescue-and-the-hump.md) — the neighbor's help, South Oates Street, Porter's, Olan Mills, WTVY, and the blue laws.
