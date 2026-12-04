@@ -19,3 +19,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Ballet and the Bad Guy](the-ballet-and-the-bad-guy.md) — the wrestling routine, the scissors, Bob Howell’s skunk, Jen Jen, and the card room.
 - [Duty Calls](duty-calls-the-st-louis-exit.md) — the boat stays in St. Louis, the crew flies out, and a six-year-old has an emergency.
 - [Death by Misadventure](death-by-misadventure.md) — the tighty whities, the taxi, the DC-9, and the Ward Wilson funeral-home memory.
+- [The Artist, the Pipe Bomb, and the Parade](the-artist-the-pipe-bomb-and-the-parade.md) — the funeral director at his palette, the little girl with the pipe bomb, and Lucille’s line at the Klan parade.

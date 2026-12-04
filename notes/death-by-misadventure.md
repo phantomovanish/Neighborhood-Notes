@@ -68,6 +68,8 @@ The plane and the funeral home are two rooms. The page does not say they are the
 
 You had been around funeral homes. You had seen things. That is your account. The page does not try to explain why a child remembers a funeral director eating a sandwich while he works on a dead girl’s face. It only says that you do.
 
+The next page picks up the same room: [The Artist, the Pipe Bomb, and the Parade](the-artist-the-pipe-bomb-and-the-parade.md).
+
 ## For the record
 
 - **Ward Wilson Funeral Home** is a real Dothan funeral home, established in **1935** by J. A. Ward and J. W. Wilson, at 2414 Hartford Highway. The little girl and the funeral director are **not named**.
