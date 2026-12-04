@@ -85,3 +85,5 @@ You remember the railroad track behind your cousin’s house as the same line th
 - Britannica, “Blue law”: https://www.britannica.com/topic/blue-law
 - FindLaw, Alabama Code Title 45, § 45-35-21 (current Houston County alcohol law): https://codes.findlaw.com/al/title-45-local-laws/al-code-sect-45-35-21/
 - The previous page, The Handlebar and the White Blouse: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-handlebar-and-the-white-blouse.md
+
+The next part continues in [God Doesn’t Waste](god-doesnt-waste-and-the-tiger-cat.md).
