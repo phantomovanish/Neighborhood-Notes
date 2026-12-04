@@ -2,7 +2,7 @@
 
 **Stephen M. Griffin (Phantom O’Vanish) · 3 December 2026**
 
-This is the rest of the Ward Wilson memory: the funeral director as an artist, the little girl with the pipe bomb, and the Klan parade where Lucille told you where not to look. The dead girl and the funeral director stay unnamed. The page keeps your words and does not turn a child’s memory into a court record.
+This is the rest of the Ward Wilson memory: the funeral director as an artist, the little girl with the pipe bomb, and the Klan parade where Lucille told you where not to look. The dead girls and the funeral director stay unnamed. The page keeps your words and does not turn a child’s memory into a court record.
 
 ## The artist
 
