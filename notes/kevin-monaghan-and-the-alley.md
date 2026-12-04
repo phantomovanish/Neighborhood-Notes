@@ -1,0 +1,39 @@
+# Kevin Monaghan, IMED, and the Ocean Beach Alley
+
+**Stephen M. Griffin (Phantom O’Vanish) · 3 December 2026**
+
+## Why the name is familiar
+
+Kevin P. Monaghan was outside general counsel to IMED Corporation from its inception in 1972 until August 1982. He was also an IMED board member and received stock options. The public record confirms the role. It does not, by itself, confirm the Cuyamaca Club story or the $12 million figure.
+
+## The Cuyamaca Club and the equity story
+
+In your words:
+
+> Kevin was Cuyamaca Club member. Incorporated a project in exchange for piece of py pi and pie! 12 million? Lotta zeroes in 1979-80-81.
+
+The public record: IMED was acquired by Warner-Lambert in 1982. In *Henry v. Monaghan*, one shareholder’s IMED stock-option proceeds were **$8,636,552.50**, and the tax dispute followed. The $12 million figure is not confirmed by that record. The Cuyamaca Club membership and the exact equity terms remain your account.
+
+## The San Diego cast
+
+Nils Lofgren’s *Cry Tough* was released in 1976. Neil Morgan was an editor and columnist at the San Diego Union-Tribune; Helen Copley ran Copley Press; Roger Hedgecock and Pete Wilson were mayors; Maureen O’Connor was mayor; Bob White was the man with the shampoo advice and the Charlie stories; Tommy O’Connor is part of the same circle. The personal encounters are your account.
+
+## Tony’s, the alley, and the Safeway sign
+
+Tony’s Martini Bar is at 5034 Newport Avenue in Ocean Beach. The rest is your account: the Safeway sign, the back alley, the trolley ghost machine, three jars in, “the fightin’ be rounds—ding!”, six punches, three each, a head butt, and both of you spread-eagle in the alley. Before Apple stores, before MacApple had stores—but not before grocery stores.
+
+No one needs to fact-check a good alley story. It is labeled as your memory.
+
+## For the record
+
+- Kevin P. Monaghan: outside general counsel, IMED, 1972–1982; board member; stock options.
+- IMED acquired by Warner-Lambert in 1982.
+- *Henry v. Monaghan* (1995) reports $8,636,552.50 in stock-option proceeds for one shareholder. The $12 million figure is not confirmed.
+- Nils Lofgren, *Cry Tough*, 1976.
+- Tony’s Martini Bar, 5034 Newport Avenue, Ocean Beach.
+
+## HAT
+
+- **Established:** Monaghan’s IMED role; the Warner-Lambert acquisition; the $8.6 million figure in the court record; Lofgren’s 1976 album; Tony’s address.
+- **Owner’s account:** Cuyamaca Club membership; the $12 million/equity story; the San Diego encounters; the alley fight; the trolley ghost machine.
+- **Open:** the exact project, the equity terms, and any $12 million figure.
