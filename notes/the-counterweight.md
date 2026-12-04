@@ -78,3 +78,5 @@ That is the public record. The personal description of Nancy Hoover and the actr
 - IMDb, *Forrest Gump* quotes: https://www.imdb.com/title/tt0109830/quotes/?item=qt0373717
 - The Copley/San Diego page: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/copley-hedgecock-and-the-1970s-table.md
 - The Lean: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-lean.md
+
+The proportion and Stargate passage continues in [The Orb and the False God](the-orb-and-the-false-god.md).
