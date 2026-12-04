@@ -64,6 +64,8 @@ That is the whole page in one line. She did not explain the Klan. She did not le
 
 The passage says, “we had a step uncle who had a Dixie TV. We recognized his shoes from a parade.” The grammar is not clear. The page does not say whose shoes you recognized, whether your step-uncle was in the parade, or what his connection was. The step-uncle stays unnamed. The connection is **Open**.
 
+The next page picks up the shoes: [The White Socks](the-white-socks.md).
+
 **Dixie TV Service** was a real Dothan business. A 1963 Headland High School yearbook ad lists “Dixie TV Service, We Service All Makes, 210 Powell St.” Whether your step-uncle owned it, worked there, or simply had a Dixie TV is **Open**. The page does not turn “had a Dixie TV” into a store ownership claim.
 
 ## For the record
