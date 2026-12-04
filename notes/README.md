@@ -6,3 +6,5 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [You Be You, We Be We](you-be-you-we-be-we.md) — Tricia Nixon the dog, the soap-opera lives, and the private life.
 - [The Hearing](the-hearing.md) — Jensen Huang before the Senate Banking Committee, with the owner’s prediction.
 - [Kevin Monaghan, IMED, and the Ocean Beach Alley](kevin-monaghan-and-the-alley.md) — the IMED counsel, the Cuyamaca Club story, and the alley fight.
+- [The Copley Table](copley-hedgecock-and-the-1970s-table.md) — Copley Press, C. Arnholt Smith, Roger Hedgecock, Bebe Rebozo, and the Mashta Island question.
+- [Across Biscayne Bay](across-biscayne-bay.md) — the Nixon/Rebozo house, the yacht, the aquarium rumor, gimbals, and the Challenger cold ring.

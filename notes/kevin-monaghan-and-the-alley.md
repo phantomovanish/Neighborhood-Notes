@@ -30,7 +30,7 @@ The court figure is 71.97% of $12 million, not exactly two-thirds. It is one sha
 
 ## The San Diego cast
 
-Nils Lofgren’s *Cry Tough* was released in 1976. Neil Morgan was an editor and columnist at the San Diego Union-Tribune; Helen Copley ran Copley Press; Roger Hedgecock and Pete Wilson were mayors; Maureen O’Connor was mayor; Bob White was the man with the shampoo advice and the Charlie stories; Tommy O’Connor is part of the same circle. The personal encounters are your account.
+Nils Lofgren’s *Cry Tough* was released in 1976. Neil Morgan was an editor and columnist at the San Diego Union-Tribune; Helen Copley ran Copley Press; Pete Wilson was mayor from 1971 to 1983, Roger Hedgecock from 1983 to 1985, and Maureen O’Connor from 1986 to 1992; Bob White was the man with the shampoo advice and the Charlie stories; Tommy O’Connor is part of the same circle. The personal encounters are your account.
 
 ## Tony’s, the alley, and the Safeway sign
 
