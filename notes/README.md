@@ -21,4 +21,5 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [Death by Misadventure](death-by-misadventure.md) — the tighty whities, the taxi, the DC-9, and the Ward Wilson funeral-home memory.
 - [The Artist, the Pipe Bomb, and the Parade](the-artist-the-pipe-bomb-and-the-parade.md) — the funeral director at his palette, the little girl with the pipe bomb, and Lucille’s line at the Klan parade.
 - [The White Socks](the-white-socks.md) — the robes and hoods, the step-uncle’s shoes, the Opp Rattlesnake Rodeo, and two family deaths.
-- [Aunt Nettie, the Cleanup, and the Show-and-Tell](aunt-nettie-the-cleanup-and-the-show-and-tell.md) — the Sims family record, two houses on Bruce and Elm, *Project Hail Mary*, the Atlanta stall, and second-grade show-and-tell.
+- [Aunt Nettie, the Cleanup, and the Show-and-Tell](aunt-nettie-the-cleanup-and-the-show-and-tell.md) — the family record, two houses on Bruce and Elm, *Project Hail Mary*, the Atlanta stall, and second-grade show-and-tell.
+- [The Paddle and the Principal](the-paddle-and-the-principal.md) — the Selma Street hall, the paddle, the phone call, and your mom asking for the funny part.

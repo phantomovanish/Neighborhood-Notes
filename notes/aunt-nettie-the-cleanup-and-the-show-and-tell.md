@@ -74,6 +74,8 @@ You did not mind shitting in your pants until everybody [knew]. Then, in second 
 
 The page does not add a moral. It just says you told the story. Your second-grade teacher’s name is private.
 
+The next page is the scene at Selma Street Elementary: [The Paddle and the Principal](the-paddle-and-the-principal.md).
+
 ## For the record
 
 - **Aunt Nettie’s cancer and smoking** are the **owner’s account**. The page does not claim cigarettes caused or did not cause her cancer.
