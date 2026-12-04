@@ -78,3 +78,5 @@ The cafe racer image is still the right one. A motorcycle racer is not just floo
 - Wikipedia, “Orbital speed”: https://en.wikipedia.org/wiki/Orbital_speed
 - Wikipedia, “Escape velocity”: https://en.wikipedia.org/wiki/Escape_velocity
 - The Copley/San Diego page: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/copley-hedgecock-and-the-1970s-table.md
+
+The cafe-racer passage continues in [The Lean](the-lean.md).
