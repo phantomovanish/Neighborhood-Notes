@@ -66,6 +66,8 @@ The teacher thought you made it up. Your mom confirmed it. The principal laughed
 
 The page ends where the passage ends: your mom is about to say something. What she says next is Open.
 
+The next page is the ice cream and the rest of the story: [Ice Cream and the Lock System](ice-cream-and-the-lock-system.md).
+
 ## For the record
 
 - **Selma Street Elementary School** is a real Dothan public school at 1501 West Selma Street. The principal and teacher are **not named**.

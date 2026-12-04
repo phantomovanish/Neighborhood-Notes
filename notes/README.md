@@ -23,3 +23,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The White Socks](the-white-socks.md) — the robes and hoods, the step-uncle’s shoes, the Opp Rattlesnake Rodeo, and two family deaths.
 - [Aunt Nettie, the Cleanup, and the Show-and-Tell](aunt-nettie-the-cleanup-and-the-show-and-tell.md) — the family record, two houses on Bruce and Elm, *Project Hail Mary*, the Atlanta stall, and second-grade show-and-tell.
 - [The Paddle and the Principal](the-paddle-and-the-principal.md) — the Selma Street hall, the paddle, the phone call, and your mom asking for the funny part.
+- [Ice Cream and the Lock System](ice-cream-and-the-lock-system.md) — Baskin-Robbins, your mom’s speech, Bob Peterman’s lost glasses, and the next-year ear incident.
