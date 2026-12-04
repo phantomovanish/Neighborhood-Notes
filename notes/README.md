@@ -16,3 +16,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Rescue and the Hump](the-rescue-and-the-hump.md) — the neighbor's help, South Oates Street, Porter's, Olan Mills, WTVY, and the blue laws.
 - [God Doesn’t Waste](god-doesnt-waste-and-the-tiger-cat.md) — the TBI as blessing, the Tiger Cat explosion, the 38 Chris Craft, and the numbers.
 - [The Huckleberry Finn Trip](the-huckleberry-finn-trip.md) — Lake Michigan to St. Louis, Bob Peterman, and Gulf Coast Wrestling.
+- [The Ballet and the Bad Guy](the-ballet-and-the-bad-guy.md) — the wrestling routine, the scissors, Bob Howell’s skunk, Jen Jen, and the card room.
