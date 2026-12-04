@@ -12,7 +12,21 @@ In your words:
 
 > Kevin was Cuyamaca Club member. Incorporated a project in exchange for piece of py pi and pie! 12 million? Lotta zeroes in 1979-80-81.
 
-The public record: IMED was acquired by Warner-Lambert in 1982. In *Henry v. Monaghan*, one shareholder’s IMED stock-option proceeds were **$8,636,552.50**, and the tax dispute followed. The $12 million figure is not confirmed by that record. The Cuyamaca Club membership and the exact equity terms remain your account.
+The public record: IMED was acquired by Warner-Lambert in 1982. In *Henry v. Monaghan*, one shareholder’s IMED stock-option proceeds were **$8,636,552.50**, and the tax dispute followed.
+
+### The number check
+
+Your account says $12 million, divided three ways at 33.33%. That is $4 million per lawyer; one lawyer’s share leaves $8 million for the other two.
+
+| Item | Amount |
+|---|---:|
+| Total | $12,000,000.00 |
+| One lawyer’s 33.33% share | $4,000,000.00 |
+| Remainder after one share | $8,000,000.00 |
+| Court record for one shareholder | $8,636,552.50 |
+| Difference from the $8M remainder | $636,552.50 |
+
+The court figure is 71.97% of $12 million, not exactly two-thirds. It is one shareholder’s proceeds, so it may not be the same pool as the three-lawyer split. Whether the $8M remainder and the $8,636,552.50 court figure describe the same pool is **Open**. The Cuyamaca Club membership and the exact equity terms remain your account.
 
 ## The San Diego cast
 
@@ -34,6 +48,6 @@ No one needs to fact-check a good alley story. It is labeled as your memory.
 
 ## HAT
 
-- **Established:** Monaghan’s IMED role; the Warner-Lambert acquisition; the $8.6 million figure in the court record; Lofgren’s 1976 album; Tony’s address.
-- **Owner’s account:** Cuyamaca Club membership; the $12 million/equity story; the San Diego encounters; the alley fight; the trolley ghost machine.
-- **Open:** the exact project, the equity terms, and any $12 million figure.
+- **Established:** Monaghan’s IMED role; the Warner-Lambert acquisition; the $8,636,552.50 figure in the court record; Lofgren’s 1976 album; Tony’s address.
+- **Owner’s account:** Cuyamaca Club membership; the $12 million total; the three-way 33.33% split; the San Diego encounters; the alley fight; the trolley ghost machine.
+- **Open:** whether the $8M remainder and the $8,636,552.50 court figure describe the same pool; the exact project and equity terms.
