@@ -16,12 +16,12 @@ The public record: IMED was acquired by Warner-Lambert in 1982. In *Henry v. Mon
 
 ### The number check
 
-Your account says $12 million, divided three ways at 33.33%. That is $4 million per lawyer; one lawyer’s share leaves $8 million for the other two.
+Your account says $12 million, divided three ways at 33.33%. The exact one-third is 33.333…%, or $4 million per lawyer; one lawyer’s share leaves $8 million for the other two. Rounded to 33.33%, the share is $3,999,600 and the remainder is $8,000,400. The table uses the exact one-third because your “$12M − $4M = $8M” uses $4M.
 
 | Item | Amount |
 |---|---:|
 | Total | $12,000,000.00 |
-| One lawyer’s 33.33% share | $4,000,000.00 |
+| One lawyer’s exact one-third share (33.333…%) | $4,000,000.00 |
 | Remainder after one share | $8,000,000.00 |
 | Court record for one shareholder | $8,636,552.50 |
 | Difference from the $8M remainder | $636,552.50 |
