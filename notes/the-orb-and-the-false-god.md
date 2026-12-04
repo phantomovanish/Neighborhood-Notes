@@ -80,3 +80,5 @@ That is not the film’s ending. It is your extension of the film’s logic: if 
 - Louvre, “Imprisoned in Stone” (Michelangelo’s Slaves): https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/imprisoned-in-stone
 - The Counterweight: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-counterweight.md
 - The Lean: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-lean.md
+
+The next section continues in [Fermi Drive and the Heliopause](fermi-drive-and-the-heliopause.md).

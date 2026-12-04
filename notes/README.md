@@ -11,3 +11,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Lean](the-lean.md) — motorcycle geometry, airflow, the HO-car beat, and the timing that wins races.
 - [The Counterweight](the-counterweight.md) — money and drag, the Forrest Gump correction, and the J. David/Nancy Hoover public record.
 - [The Orb and the False God](the-orb-and-the-false-god.md) — proportion, local clocks, and the Stargate riff.
+- [Fermi Drive and the Heliopause](fermi-drive-and-the-heliopause.md) — the Otay Mesa street, the Fermi paradox, the DNA-scrub idea, and the virgin-birth comparison.
