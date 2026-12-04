@@ -138,3 +138,5 @@ You call wrestling “choreography.” That is the right word for the cooperativ
 - The previous page, God Doesn’t Waste: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/god-doesnt-waste-and-the-tiger-cat.md
 
 The next part continues in [The Ballet and the Bad Guy](the-ballet-and-the-bad-guy.md).
+
+The trip ends in [Duty Calls](duty-calls-the-st-louis-exit.md).
