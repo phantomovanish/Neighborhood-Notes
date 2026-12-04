@@ -58,6 +58,8 @@ On one hand, it is funny. On the other hand, panic. What do you do now? Then the
 
 The page does not treat that as a diagnosis. It treats it as the voice in the room. A six-year-old with a bowel accident and a brain injury goes to the dark thought first. Then he says “come on.” The passage ends there. What happens next is Open.
 
+The next page picks it up: [Death by Misadventure](death-by-misadventure.md).
+
 ## For the record
 
 - The St. Louis exit, the decision to leave the boat, the flight plan, the industrial dock, the bathroom across the water, the boat entry, the accident, the panic, and the TBI thought are the **owner’s account**.
