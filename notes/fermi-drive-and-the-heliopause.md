@@ -82,6 +82,8 @@ The penalty in the text is harsh: if the evidence is not found, the woman is bro
 
 The passage ends with a family break at eleven. The sentence stops in the middle of a family scene. The full text is in the private record because it is unfinished and names family members. The public page does not fill in the rest. If you want that part public, say so and I will put your words in exactly.
 
+The next part continues in [The Handlebar and the White Blouse](the-handlebar-and-the-white-blouse.md).
+
 ## For the record
 
 - Enrico Fermi asked “Where is everybody?” at Los Alamos in 1950. There is no convincing evidence of extraterrestrial civilizations.
