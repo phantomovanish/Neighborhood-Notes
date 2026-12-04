@@ -42,7 +42,7 @@ WTVY has been in Dothan since 1955. Your Saturday-night work there is your accou
 
 You said Porter’s gas station was one place you could go to gamble. Porter’s Exxon is listed at **361 South Oates Street**, Dothan. The address is established. The gambling is your account.
 
-You said “the sports palace, the pool hall there by the hump on South Street.” The street is **South Oates Street**, not South Street. Dothan’s historic “hump” is the bridge in the **100 block of South Oates Street**, just north of downtown. It was built in 1923 and carries South Oates Street — US 231 — over the railroad. That is the hump.
+You said “the sports palace, the pool hall there by the hump on South Street.” The street is **South Oates Street**, not South Street. Dothan’s historic “hump” is the bridge in the **100 block of South Oates Street**, just north of downtown. Local history lists it as built in 1923; it carries South Oates Street — US 231 — over the railroad. That is the hump.
 
 I could not verify a Dothan pool hall called the Sports Palace. The name stays your account. The pool hall by the hump may have had another name, or the name may be a memory. The page does not invent one.
 
@@ -50,11 +50,11 @@ I could not verify a Dothan pool hall called the Sports Palace. The name stays y
 
 You said “Olin Mills photographer right there right across from that hump.” The company is **Olan Mills**, not Olin Mills. Olan Mills was founded in 1932 and operated portrait studios across Alabama, including Dothan. The old downtown studio across from the hump is your account; the company spelling is established.
 
-The railroad track behind your cousin’s house is the same line that crosses the hump. You played on it. That is a childhood memory. The page records it; it does not recommend playing on railroad tracks.
+You remember the railroad track behind your cousin’s house as the same line that crosses the hump. That is your account; the page does not map the exact line. You played on it. The page records the memory; it does not recommend playing on railroad tracks.
 
 ## For the record
 
-- Dothan’s “hump” is the bridge in the **100 block of South Oates Street**, not South Street. It was built in 1923 and carries South Oates Street/US 231 over the railroad.
+- Dothan’s “hump” is the bridge in the **100 block of South Oates Street**, not South Street. Local history lists it as built in 1923; it carries South Oates Street/US 231 over the railroad.
 - **Porter’s Exxon** is at **361 South Oates Street**, Dothan. The gambling memory is the owner’s account.
 - The company is **Olan Mills**, not Olin Mills. It was founded in 1932 and had Dothan studios. The old downtown location across from the hump is the owner’s account.
 - **WTVY** has been in Dothan since 1955. The owner’s Saturday-night work there is his account.
@@ -66,7 +66,7 @@ The railroad track behind your cousin’s house is the same line that crosses th
 
 ## HAT
 
-- **Established:** the hump’s location on South Oates Street and its 1923 bridge; Porter’s Exxon at 361 South Oates; Olan Mills’s spelling, founding, and Dothan presence; WTVY in Dothan since 1955; the definition of blue laws; South Oates Street as US 231; Scott Carpenter as a Mercury astronaut.
+- **Established:** the hump’s location on South Oates Street; local history lists the bridge as built in 1923; Porter’s Exxon at 361 South Oates; Olan Mills’s spelling, founding, and Dothan presence; WTVY in Dothan since 1955; the definition of blue laws; South Oates Street as US 231; Scott Carpenter as a Mercury astronaut.
 - **Owner’s account:** the rescue; the mother’s offer to pay for the “blinds”; the memory returning decades later; the neighbor’s family; the club; the back-door arrangement; the gambling at Porter’s; the Sports Palace; the old Olan Mills across from the hump; playing on the railroad track.
 - **Private:** the neighbor’s name and family names; the child’s physical detail; the treatment date and the private passage about your preferences; the exact private addresses.
 - **Open:** “blinds” vs “blouse”; the name of the club; the name of the Sports Palace; the old Olan Mills location; the exact route from WTVY to the club.
