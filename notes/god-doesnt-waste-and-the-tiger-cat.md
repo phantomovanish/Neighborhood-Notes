@@ -125,3 +125,5 @@ The page does not turn the list into doctrine or identify the princess. It is yo
 - OSHA Occupational Chemical Database, “Diesel Fuel” (flash point 125°F): https://www.osha.gov/chemicaldata/909
 - The previous page, The Rescue and the Hump: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-rescue-and-the-hump.md
 - The page before that, The Handlebar and the White Blouse: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/the-handlebar-and-the-white-blouse.md
+
+The next part continues in [The Huckleberry Finn Trip](the-huckleberry-finn-trip.md).

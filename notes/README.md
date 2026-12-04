@@ -15,3 +15,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Handlebar and the White Blouse](the-handlebar-and-the-white-blouse.md) — the 1965 fall at 1111 Sumter Street, the first TBI, and the rescue behind the memory.
 - [The Rescue and the Hump](the-rescue-and-the-hump.md) — the neighbor's help, South Oates Street, Porter's, Olan Mills, WTVY, and the blue laws.
 - [God Doesn’t Waste](god-doesnt-waste-and-the-tiger-cat.md) — the TBI as blessing, the Tiger Cat explosion, the 38 Chris Craft, and the numbers.
+- [The Huckleberry Finn Trip](the-huckleberry-finn-trip.md) — Lake Michigan to St. Louis, Bob Peterman, and Gulf Coast Wrestling.
