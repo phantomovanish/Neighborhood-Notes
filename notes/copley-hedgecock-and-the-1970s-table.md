@@ -123,3 +123,5 @@ The court figure is 71.97% of $12 million, not exactly two-thirds. It is one sha
 - Kevin Monaghan note and arithmetic: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/kevin-monaghan-and-the-alley.md
 
 The Biscayne Bay passage continues in [Across Biscayne Bay](across-biscayne-bay.md).
+
+The J. David and Nancy Hoover circle continues in [The Counterweight](the-counterweight.md).

@@ -9,3 +9,4 @@ First-person pieces from the neighborhood. These are the author’s words, not a
 - [The Copley Table](copley-hedgecock-and-the-1970s-table.md) — Copley Press, C. Arnholt Smith, Roger Hedgecock, Bebe Rebozo, and the Mashta Island question.
 - [Across Biscayne Bay](across-biscayne-bay.md) — the Nixon/Rebozo house, the yacht, the aquarium rumor, gimbals, and the Challenger cold ring.
 - [The Lean](the-lean.md) — motorcycle geometry, airflow, the HO-car beat, and the timing that wins races.
+- [The Counterweight](the-counterweight.md) — money and drag, the Forrest Gump correction, and the J. David/Nancy Hoover public record.

@@ -70,3 +70,5 @@ The message then turns to a private portrait of a woman. The public notebook is 
 - Wikipedia, “Slot car”: https://en.wikipedia.org/wiki/Slot_car
 - Wikipedia, “Motorcycle countersteering”: https://en.wikipedia.org/wiki/Countersteering
 - The Biscayne Bay note and the cold-ring passage: https://github.com/phantomovanish/Neighborhood-Notes/blob/main/notes/across-biscayne-bay.md
+
+The “negate drag” passage continues in [The Counterweight](the-counterweight.md).
