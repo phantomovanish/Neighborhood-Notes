@@ -34,6 +34,8 @@ Your step-aunt, the step-uncle’s wife, was killed in a car accident going to A
 
 The page withholds the surname after “Nettie.” The family names, the funeral home, and the date of the car accident are private.
 
+The next page carries the family record and the flight cleanup: [Aunt Nettie, the Cleanup, and the Show-and-Tell](aunt-nettie-the-cleanup-and-the-show-and-tell.md).
+
 ## What the shoes mean
 
 The shoes are not just shoes. They are the tell. The robes are the cover-up; the shoes are the ordinary detail that gives the cover-up away. Lucille told you to look at the robes. You looked at the feet. Both are true. The child who was told not to stare at the feet is the child who recognized the socks.
